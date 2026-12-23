@@ -12,7 +12,7 @@ pillow==11.3.0
 tifffile==2023.4.12
 imagecodecs==2023.1.23     # decodes the LZW-compressed CPJUMP1 TIFFs
 pyyaml==6.0.3
-pyarrow==11.0.0
+pyarrow==14.0.1
 openpyxl==3.1.5            # Q4 datasheet
 psutil==5.9.0
 optuna==5.0.0              # guided path search (TPE + successive halving)
